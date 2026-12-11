@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+playwright-report/
+test-results/
+# Submission bundles are generated artifacts; share them separately.
+*.bundle
