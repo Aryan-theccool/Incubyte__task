@@ -54,8 +54,9 @@ export class TicketService {
       }
     }
     if (filters.q) {
-      conditions.push("(name LIKE ? ESCAPE '\\' OR venue LIKE ? ESCAPE '\\')");
-      values.push(like(filters.q), like(filters.q));
+      const alternative = filters.q.replace(/arjit/gi, 'Arijit');
+      conditions.push("(name LIKE ? ESCAPE '\\' OR venue LIKE ? ESCAPE '\\' OR name LIKE ? ESCAPE '\\')");
+      values.push(like(filters.q), like(filters.q), like(alternative));
     }
     if (filters.category) {
       conditions.push('category = ?');

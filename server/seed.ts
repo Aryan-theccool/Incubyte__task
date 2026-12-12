@@ -16,6 +16,36 @@ if (adminPassword && (adminPassword.length < 10 || Buffer.byteLength(adminPasswo
 const adminHash = adminPassword ? await bcrypt.hash(adminPassword, 10) : null;
 const samples = [
   {
+    code: 'DEMO-ARIJIT',
+    name: 'Demo: Arijit Singh concert',
+    venue: 'Demo Arena, Mumbai',
+    category: 'concert' as const,
+    ticketPrice: 1999,
+    seatsAvailable: 150,
+    days: 30,
+    hour: 20,
+  },
+  {
+    code: 'DEMO-SHREYA',
+    name: 'Demo: Shreya Ghoshal concert',
+    venue: 'Demo Arena, Bengaluru',
+    category: 'concert' as const,
+    ticketPrice: 1799,
+    seatsAvailable: 120,
+    days: 40,
+    hour: 19,
+  },
+  {
+    code: 'DEMO-DILJIT',
+    name: 'Demo: Diljit Dosanjh concert',
+    venue: 'Demo Arena, New Delhi',
+    category: 'concert' as const,
+    ticketPrice: 2499,
+    seatsAvailable: 200,
+    days: 50,
+    hour: 19,
+  },
+  {
     code: 'EN-JAZZ',
     name: 'Jazz under the stars',
     venue: 'The Piano Man, New Delhi',
